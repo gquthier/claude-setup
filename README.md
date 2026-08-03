@@ -1,4 +1,8 @@
+<div align="center">
+
 # Claude Setup
+
+### Le setup parfait pour Claude Code en 5 minutes.
 
 ```
    _____ _                 _        _____      _
@@ -11,11 +15,26 @@
                                                         |_|
 ```
 
-> **Le setup parfait pour Claude Code en 5 minutes.**
+<br>
 
-`claude-setup` est un skill conversationnel qui automatise tout ce qu'un nouveau dev doit faire après avoir installé Claude Code : Second Brain, CLIs, MCP servers, skills, sub-agents et API keys. Une seule commande, et tu pars de zéro à un environnement productif.
+<a href="https://bizos.cc">
+<img src="https://img.shields.io/badge/BizOS-build%20autonomous%20companies-0A0A0A?style=for-the-badge&labelColor=0A0A0A" alt="BizOS — build autonomous companies">
+</a>
+
+<br><br>
+
+<a href="https://x.com/gauthierthiry"><img src="https://img.shields.io/badge/@gauthierthiry-0A0A0A?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+<a href="https://youtube.com/@gquthier"><img src="https://img.shields.io/badge/@gquthier-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+
+<br>
+
+<sub>Second Brain · sub-agents · MCP · clés API</sub>
+
+</div>
 
 ---
+
+`claude-setup` est un skill conversationnel qui automatise tout ce qu'un nouveau dev doit faire après avoir installé Claude Code : Second Brain, CLIs, MCP servers, skills, sub-agents et API keys. Une seule commande, et tu pars de zéro à un environnement productif.
 
 ## Quick start
 
@@ -131,3 +150,24 @@ Relance `install.sh` autant de fois que tu veux. Le script :
 MIT — voir [`LICENSE`](LICENSE).
 
 Built by [Gauthier](https://github.com/gquthier).
+
+---
+
+<div align="center">
+
+<br>
+
+### Tu construis quelque chose qui tourne tout seul ?
+
+**[bizos.cc](https://bizos.cc)** — build autonomous companies.
+
+<br>
+
+<a href="https://x.com/gauthierthiry"><img src="https://img.shields.io/badge/@gauthierthiry-0A0A0A?style=flat-square&logo=x&logoColor=white" alt="X"></a>
+<a href="https://youtube.com/@gquthier"><img src="https://img.shields.io/badge/@gquthier-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube"></a>
+
+<br><br>
+
+<sub>Par <a href="https://x.com/gauthierthiry">Gauthier Thiry</a></sub>
+
+</div>
