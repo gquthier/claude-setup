@@ -1,8 +1,10 @@
 <div align="center">
 
-# Claude Setup
+<img src="https://img.shields.io/badge/AGENTIC-SETUP-12A594?style=flat-square&labelColor=12A594&color=1A1A1A" alt="AGENTIC · SETUP">
 
-### Le setup parfait pour Claude Code en 5 minutes.
+# Autonomous Dev Setup
+
+### D'une installation vide à un environnement Claude Code productif, en 5 minutes.
 
 ```
    _____ _                 _        _____      _
@@ -14,6 +16,8 @@
                                                         | |
                                                         |_|
 ```
+
+Tout ce qu'un nouveau dev doit configurer après l'install,<br>fait à sa place par une seule conversation.<br>Tu pars de zéro, tu repars équipé.
 
 <br>
 
@@ -28,7 +32,7 @@
 
 <br>
 
-<sub>Second Brain · sub-agents · MCP · clés API</sub>
+<sub>Skill conversationnel · Second Brain · CLIs · serveurs MCP · skills · sub-agents · clés API</sub>
 
 </div>
 
