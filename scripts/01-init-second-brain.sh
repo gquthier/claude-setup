@@ -52,7 +52,9 @@ OS_VAL="${CS_OS:-$(uname -s)}"
 ARCH_VAL="${CS_ARCH:-$(uname -m)}"
 SHELL_VAL="${CS_SHELL:-$SHELL}"
 NODE_VAL="$(command -v node 2>/dev/null && node --version 2>/dev/null || echo 'non installé')"
+NODE_VAL="$(printf '%s' "$NODE_VAL" | tr '\n' ' ')"
 PYTHON_VAL="$(command -v python3 2>/dev/null && python3 --version 2>/dev/null || echo 'non installé')"
+PYTHON_VAL="$(printf '%s' "$PYTHON_VAL" | tr '\n' ' ')"
 
 sed -e "s|{{OS}}|$OS_VAL|g" \
     -e "s|{{ARCH}}|$ARCH_VAL|g" \

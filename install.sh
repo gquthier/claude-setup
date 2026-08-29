@@ -11,7 +11,7 @@ if [ -n "${BASH_SOURCE[0]:-}" ] && [ -f "${BASH_SOURCE[0]}" ]; then
 else
   # Run via curl | bash → clone temporairement
   SCRIPT_DIR="$(mktemp -d)"
-  echo "==> Téléchargement de claude-setup dans $SCRIPT_DIR…"
+  echo "==> Téléchargement de claude-setup dans ${SCRIPT_DIR}…"
   if ! command -v git >/dev/null 2>&1; then
     echo "ERR: git requis pour le mode curl|bash" >&2
     exit 1
